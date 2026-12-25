@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Roofline 模型示意图</title>
+  <desc id="desc">横轴为算术强度，纵轴为可达成性能。斜线表示内存带宽限制区域，水平线表示峰值计算性能限制区域，两者交点为硬件平衡点。</desc>
+  <rect width="1200" height="760" fill="#ffffff"/>
+  <text x="600" y="62" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="32" font-weight="700" fill="#202124">Roofline 模型示意图</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#30343b"/>
+    </marker>
+  </defs>
+  <path d="M160 620 L650 240 L650 620 Z" fill="#4c8bf5" opacity="0.08"/>
+  <path d="M650 240 L1100 240 L1100 620 L650 620 Z" fill="#34a853" opacity="0.07"/>
+  <line x1="160" y1="640" x2="1130" y2="640" stroke="#30343b" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="140" y1="650" x2="140" y2="100" stroke="#30343b" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="160" y1="620" x2="650" y2="240" stroke="#3569b8" stroke-width="7"/>
+  <line x1="650" y1="240" x2="1100" y2="240" stroke="#2c8947" stroke-width="7"/>
+  <line x1="650" y1="240" x2="650" y2="640" stroke="#70757a" stroke-width="2" stroke-dasharray="10 10"/>
+  <circle cx="650" cy="240" r="10" fill="#202124"/>
+  <text x="400" y="350" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="30" font-weight="700" fill="#285a9e" transform="rotate(-38 400 350)">内存带宽上限（Peak BW）</text>
+  <text x="875" y="205" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="29" font-weight="700" fill="#23723a">峰值计算性能（Peak FLOPs/s）</text>
+  <text x="400" y="525" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="30" font-weight="700" fill="#285a9e">内存密集型（Memory-Bound）</text>
+  <text x="875" y="465" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="30" font-weight="700" fill="#23723a">计算密集型（Compute-Bound）</text>
+  <text x="650" y="692" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-style="italic" fill="#30343b">I<tspan baseline-shift="sub" font-size="18">balance</tspan></text>
+  <text x="650" y="220" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="23" fill="#30343b">硬件平衡点</text>
+  <text x="635" y="742" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="27" fill="#202124">算术强度 I（FLOPs/Byte，对数坐标）</text>
+  <text x="48" y="385" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="27" fill="#202124" transform="rotate(-90 48 385)">可达成性能（FLOPs/s，对数坐标）</text>
+</svg>
