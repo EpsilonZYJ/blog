@@ -263,15 +263,6 @@
   </url>
   
   <url>
-    <loc>https://epsilonzyj.github.io/blog/posts/NAGphormer.html</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://epsilonzyj.github.io/blog/posts/67ad26dd.html</loc>
     
     <lastmod>2026-12-26</lastmod>
@@ -281,7 +272,34 @@
   </url>
   
   <url>
+    <loc>https://epsilonzyj.github.io/blog/posts/NAGphormer.html</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://epsilonzyj.github.io/blog/posts/f7539049.html</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://epsilonzyj.github.io/blog/posts/DUALFormer.html</loc>
+    
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://epsilonzyj.github.io/blog/posts/ebcd0e10.html</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -318,24 +336,6 @@
   
   <url>
     <loc>https://epsilonzyj.github.io/blog/posts/c6b8d3b6.html</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://epsilonzyj.github.io/blog/posts/DUALFormer.html</loc>
-    
-    <lastmod>2026-12-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://epsilonzyj.github.io/blog/posts/ebcd0e10.html</loc>
     
     <lastmod>2026-12-26</lastmod>
     
@@ -586,6 +586,13 @@
   </url>
   
   <url>
+    <loc>https://epsilonzyj.github.io/blog/categories/AI/Graph-ML/Graph-Transformer/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://epsilonzyj.github.io/blog/categories/AI/Graph-ML/GNN/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -594,13 +601,6 @@
   
   <url>
     <loc>https://epsilonzyj.github.io/blog/categories/AI/Tools/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://epsilonzyj.github.io/blog/categories/AI/Graph-ML/Graph-Transformer/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -635,6 +635,13 @@
   </url>
   
   <url>
+    <loc>https://epsilonzyj.github.io/blog/categories/Course/ICS/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://epsilonzyj.github.io/blog/categories/%E6%9C%AC%E7%AB%99%E6%90%AD%E5%BB%BA/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -649,7 +656,7 @@
   </url>
   
   <url>
-    <loc>https://epsilonzyj.github.io/blog/categories/Course/ICS/</loc>
+    <loc>https://epsilonzyj.github.io/blog/categories/AI/Graph-ML/Graph-Transformer/Tokenizing/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -678,13 +685,6 @@
   
   <url>
     <loc>https://epsilonzyj.github.io/blog/categories/AI/Graph-ML/Graph-Transformer/Model-Architecture/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://epsilonzyj.github.io/blog/categories/AI/Graph-ML/Graph-Transformer/Tokenizing/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
